@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background: linear-gradient(to bottom right, #f8fafc, #f1f5f9, #f8fafc);
+    color: #1f2937;
+  }
+}
+
+/* Neumorphic component styles */
+.neumorphic-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #f3f4f6;
+  color: #2563eb;
+  font-weight: 700;
+  box-shadow: 4px 4px 8px #d1d9e6, -4px -4px 8px #ffffff;
+  transition: all 150ms;
+}
+
+.neumorphic-btn:hover {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+}
+
+.neumorphic-btn:active {
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+  transform: scale(0.98);
+}
+
+.neumorphic-card {
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff;
+}
+
+.neumorphic-input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  outline: none;
+  transition: all 200ms;
+  box-shadow: inset 3px 3px 6px #d1d9e6, inset -3px -3px 6px #ffffff;
+}
+
+.neumorphic-input:focus {
+  box-shadow: inset 1px 1px 2px #d1d9e6, inset -1px -1px 2px #ffffff;
+}
+
+/* Neumorphic scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 5px;
+  box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #ffffff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
